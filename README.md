@@ -4,7 +4,7 @@
 
 In this project I implemented GPT-2 auto regressive decoder only model architecture from scratch using Pytorch. During the process I also deeply explained each components like:
 
-* Tokenizer
+* Tokenizer (I also implemented and show demonstrative training of Byte Pair Encoder Tokenization. But I use OpenAI TikToken here.)
 * Attention: Self Attention, Causal Attention, Multihead Attention
 * Decoder block
 * Temperature, Top K sampling
@@ -12,7 +12,6 @@ In this project I implemented GPT-2 auto regressive decoder only model architect
 * Pretraining and optimization.
 * Fine tuning one pretrained model
 
-I also implemented and show demonstrative training of Byte Pair Encoder Tokenization. But I use OpenAI TikToken here.
 
 ![alt text](gpt2_124M_architecture.png)
 

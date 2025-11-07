@@ -9,8 +9,8 @@ In this project I implemented GPT-2 auto regressive decoder only model architect
 * Decoder block
 * Temperature, Top K sampling
 * Data preparation for training
-* Pretraining and optimization.
-* Fine tuning one pretrained model
+* Pretraining and optimization
+* Fine tuning on pretrained weights
 
 
 ![alt text](gpt2_124M_architecture.png)
